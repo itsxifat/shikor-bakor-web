@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --forest: #2D5016;
+    --amber: #8B6914;
+    --terracotta: #C4813A;
+    --cream: #FAF7F0;
+    --warm-brown: #2C2316;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+  }
+
+  html::-webkit-scrollbar {
+    display: none; /* Chrome/Safari/Opera */
+  }
+
+  body {
+    background-color: #FAF7F0;
+    color: #2C2316;
+    font-family: var(--font-hind), 'Hind Siliguri', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #C4813A;
+    color: #FAF7F0;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .grain-overlay {
+    position: relative;
+  }
+
+  .grain-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('/images/brand/grain-texture.svg');
+    background-repeat: repeat;
+    background-size: 200px;
+    opacity: 0.04;
+    mix-blend-mode: overlay;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .text-bengali {
+    line-height: 1.85;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-terracotta text-cream font-semibold rounded-full transition-all duration-300 hover:bg-terracotta-dark active:scale-95 shadow-md hover:shadow-lg;
+  }
+
+  .blob-border {
+    border-radius: 60% 40% 55% 45% / 45% 55% 40% 60%;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Botanical SVG path animation setup */
+.botanical-path {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+}
+
+/* Reduce motion support */
+@media (prefers-reduced-motion: reduce) {
+  .botanical-path {
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+  }
+
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Admin panel specific */
+.admin-sidebar {
+  min-height: 100vh;
+}
+
+/* Product card hover */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(44, 35, 22, 0.15);
+}

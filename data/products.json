@@ -1,0 +1,272 @@
+[
+  {
+    "id": "prod_001",
+    "name": { "bn": "অশ্বগন্ধার শিকড়", "en": "Ashwagandha Root" },
+    "slug": "ashwagandha-root",
+    "category": "adaptogen",
+    "price": 380,
+    "currency": "BDT",
+    "weight": "100g",
+    "description": {
+      "bn": "অশ্বগন্ধা (Withania somnifera) হাজার বছর ধরে আয়ুর্বেদিক চিকিৎসায় ব্যবহৃত একটি অমূল্য ভেষজ উদ্ভিদ। এর শিকড় বিশেষভাবে শক্তিশালী — এতে রয়েছে উইথানোলাইডস নামক সক্রিয় যৌগ যা শরীর ও মনকে সজীব রাখে। বাংলাদেশের বিভিন্ন অঞ্চলে এটি 'অশ্বগন্ধা' বা 'আশ্বিনী মূল' নামে পরিচিত। আমাদের অশ্বগন্ধার শিকড় সরাসরি প্রাকৃতিক পরিবেশে জন্মানো গাছ থেকে সংগ্রহ করা হয়, কোনো কৃত্রিম সার বা কীটনাশক ব্যবহার করা হয় না।",
+      "en": "Ashwagandha (Withania somnifera) is a precious medicinal herb used in Ayurvedic medicine for thousands of years. Its roots are particularly powerful — containing active compounds called withanolides that keep the body and mind rejuvenated. Our Ashwagandha roots are harvested directly from plants grown in natural environments, with no synthetic fertilizers or pesticides used."
+    },
+    "benefits": {
+      "bn": [
+        "মানসিক চাপ ও উদ্বেগ উল্লেখযোগ্যভাবে কমায়",
+        "শারীরিক শক্তি ও সহনশীলতা বৃদ্ধি করে",
+        "ঘুমের মান উন্নত করে ও অনিদ্রা দূর করে",
+        "রোগ প্রতিরোধ ক্ষমতা শক্তিশালী করে",
+        "থাইরয়েড ও অ্যাড্রিনাল গ্রন্থির কার্যক্ষমতা নিয়ন্ত্রণ করে",
+        "পুরুষদের টেস্টোস্টেরন মাত্রা ও উর্বরতা বাড়াতে সহায়তা করে",
+        "প্রদাহ বিরোধী গুণাবলী রয়েছে"
+      ],
+      "en": [
+        "Significantly reduces mental stress and anxiety",
+        "Boosts physical strength and endurance",
+        "Improves sleep quality and relieves insomnia",
+        "Strengthens the immune system",
+        "Regulates thyroid and adrenal gland function",
+        "Helps boost testosterone levels and fertility in men",
+        "Has strong anti-inflammatory properties"
+      ]
+    },
+    "ingredients": {
+      "bn": "১০০% বিশুদ্ধ অশ্বগন্ধার শিকড় (Withania somnifera), কোনো সংযোজন নেই।",
+      "en": "100% pure Ashwagandha root (Withania somnifera), no additives."
+    },
+    "how_to_use": {
+      "bn": "১ চা চামচ (প্রায় ৩-৫ গ্রাম) গুঁড়া উষ্ণ দুধ বা পানিতে মিশিয়ে রাতে ঘুমানোর আগে পান করুন। প্রথম সপ্তাহে অল্প পরিমাণে শুরু করুন। ৮-১২ সপ্তাহ নিয়মিত সেবনে সর্বোত্তম ফলাফল পাওয়া যায়।",
+      "en": "Mix 1 teaspoon (about 3-5g) of powder in warm milk or water and drink before bed. Start with a smaller amount in the first week. Optimal results are achieved with regular use for 8-12 weeks."
+    },
+    "images": ["/images/products/ashwagandha-placeholder.jpg"],
+    "meta_title": {
+      "bn": "অশ্বগন্ধার শিকড় — মানসিক চাপ কমানো ও শক্তি বৃদ্ধির প্রাকৃতিক উপায়",
+      "en": "Ashwagandha Root — Natural Stress Relief and Energy Booster"
+    },
+    "meta_description": {
+      "bn": "শিকড় বাকড়ের বিশুদ্ধ অশ্বগন্ধার শিকড় মানসিক চাপ কমায়, শক্তি বাড়ায় ও ঘুম উন্নত করে। ১০০% প্রাকৃতিক, কোনো কৃত্রিম উপাদান নেই।",
+      "en": "Shikor Bakor's pure Ashwagandha root reduces stress, boosts energy and improves sleep. 100% natural, no artificial ingredients."
+    },
+    "keywords": ["ashwagandha", "অশ্বগন্ধা", "bengali herbs", "adaptogen", "stress relief", "herbal root", "shikor bakor"],
+    "stock_status": "in_stock",
+    "featured": true,
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "prod_002",
+    "name": { "bn": "শতাবরীর শিকড়", "en": "Shatavari Root" },
+    "slug": "shatavari-root",
+    "category": "adaptogen",
+    "price": 420,
+    "currency": "BDT",
+    "weight": "100g",
+    "description": {
+      "bn": "শতাবরী (Asparagus racemosus) নারীদের স্বাস্থ্যের জন্য আয়ুর্বেদে সবচেয়ে গুরুত্বপূর্ণ ভেষজ উদ্ভিদ হিসেবে বিবেচিত। সংস্কৃতে 'শতাবরী' মানে 'যার একশত স্বামী' — অর্থাৎ এটি নারীর অসাধারণ শক্তি ও উর্বরতার প্রতীক। এর শিকড়ে রয়েছে স্টেরয়েডাল স্যাপোনিন, যা হরমোনের ভারসাম্য রক্ষায় অতুলনীয়।",
+      "en": "Shatavari (Asparagus racemosus) is considered the most important herb for women's health in Ayurveda. Its roots contain steroidal saponins that are unparalleled in maintaining hormonal balance. Our Shatavari is sustainably wild-harvested from forests to preserve its potency."
+    },
+    "benefits": {
+      "bn": [
+        "নারীদের হরমোনের ভারসাম্য রক্ষা করে",
+        "মাসিকের ব্যথা ও অনিয়ম দূর করে",
+        "বুকের দুধ উৎপাদন বাড়ায়",
+        "মেনোপজের লক্ষণ কমায়",
+        "প্রজনন স্বাস্থ্য উন্নত করে",
+        "শরীরের আর্দ্রতা ধরে রাখে",
+        "মানসিক শান্তি ও প্রশান্তি দেয়"
+      ],
+      "en": [
+        "Maintains hormonal balance in women",
+        "Relieves menstrual pain and irregularities",
+        "Increases breast milk production",
+        "Reduces menopausal symptoms",
+        "Improves reproductive health",
+        "Retains body moisture and hydration",
+        "Promotes mental calm and tranquility"
+      ]
+    },
+    "ingredients": {
+      "bn": "১০০% বিশুদ্ধ শতাবরীর শিকড় (Asparagus racemosus), কোনো সংযোজন নেই।",
+      "en": "100% pure Shatavari root (Asparagus racemosus), no additives."
+    },
+    "how_to_use": {
+      "bn": "১ চা চামচ গুঁড়া উষ্ণ দুধে মিশিয়ে সকালে বা রাতে পান করুন। মধু যোগ করতে পারেন। গর্ভাবস্থায় ব্যবহারের আগে চিকিৎসকের পরামর্শ নিন।",
+      "en": "Mix 1 teaspoon of powder in warm milk and drink in the morning or at night. Honey may be added. Consult a doctor before use during pregnancy."
+    },
+    "images": ["/images/products/shatavari-placeholder.jpg"],
+    "meta_title": {
+      "bn": "শতাবরীর শিকড় — নারীর হরমোন ও প্রজনন স্বাস্থ্যের প্রাকৃতিক সমাধান",
+      "en": "Shatavari Root — Natural Solution for Women's Hormonal and Reproductive Health"
+    },
+    "meta_description": {
+      "bn": "শিকড় বাকড়ের বিশুদ্ধ শতাবরীর শিকড় নারীর হরমোন সমতা রক্ষা করে, মাসিকের সমস্যা দূর করে এবং প্রজনন স্বাস্থ্য উন্নত করে।",
+      "en": "Shikor Bakor's pure Shatavari root balances women's hormones, relieves menstrual issues and improves reproductive health."
+    },
+    "keywords": ["shatavari", "শতাবরী", "women health", "hormonal balance", "bengali herbs", "herbal root"],
+    "stock_status": "in_stock",
+    "featured": true,
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "prod_003",
+    "name": { "bn": "ব্রাহ্মীর শিকড়", "en": "Brahmi Root" },
+    "slug": "brahmi-root",
+    "category": "adaptogen",
+    "price": 350,
+    "currency": "BDT",
+    "weight": "100g",
+    "description": {
+      "bn": "ব্রাহ্মী (Bacopa monnieri) মস্তিষ্কের জন্য প্রকৃতির সেরা উপহার। এই ক্ষুদ্র জলজ উদ্ভিদের শিকড় স্মৃতিশক্তি, মনোযোগ ও বুদ্ধিমত্তা বৃদ্ধিতে অতুলনীয়। বাংলাদেশের হাওর অঞ্চল ও জলাভূমি থেকে সংগৃহীত এই ব্রাহ্মীর শিকড় সর্বোচ্চ মানের।",
+      "en": "Brahmi (Bacopa monnieri) is nature's greatest gift for the brain. This small aquatic plant's roots are unparalleled in enhancing memory, focus and intelligence. Our Brahmi roots are collected from the haor regions and wetlands of Bangladesh, ensuring the highest quality."
+    },
+    "benefits": {
+      "bn": [
+        "স্মৃতিশক্তি ও মনোযোগ ক্ষমতা উল্লেখযোগ্যভাবে বৃদ্ধি করে",
+        "মস্তিষ্কের নতুন কোষ গঠনে সহায়তা করে",
+        "পরীক্ষার্থী ও শিক্ষার্থীদের জন্য বিশেষভাবে উপকারী",
+        "মাথা ব্যথা ও মাইগ্রেন কমায়",
+        "মানসিক অবসাদ দূর করে",
+        "শিশুদের মানসিক বিকাশে সহায়তা করে",
+        "অ্যালঝেইমার প্রতিরোধে কার্যকর"
+      ],
+      "en": [
+        "Significantly enhances memory and concentration",
+        "Supports formation of new brain cells (neurogenesis)",
+        "Especially beneficial for students and exam-takers",
+        "Reduces headaches and migraines",
+        "Relieves mental fatigue and depression",
+        "Supports mental development in children",
+        "Effective in preventing Alzheimer's disease"
+      ]
+    },
+    "ingredients": {
+      "bn": "১০০% বিশুদ্ধ ব্রাহ্মীর শিকড় (Bacopa monnieri), কোনো সংযোজন নেই।",
+      "en": "100% pure Brahmi root (Bacopa monnieri), no additives."
+    },
+    "how_to_use": {
+      "bn": "আধা চা চামচ গুঁড়া ঘি বা নারকেল তেলের সাথে মিশিয়ে সকালে খালি পেটে খান। ৩০ মিনিট পরে নাস্তা করুন। ধীরে ধীরে পরিমাণ বাড়ান।",
+      "en": "Mix half a teaspoon of powder with ghee or coconut oil and eat on an empty stomach in the morning. Have breakfast 30 minutes later. Gradually increase the amount."
+    },
+    "images": ["/images/products/brahmi-placeholder.jpg"],
+    "meta_title": {
+      "bn": "ব্রাহ্মীর শিকড় — স্মৃতিশক্তি ও মস্তিষ্কের প্রাকৃতিক পুষ্টি",
+      "en": "Brahmi Root — Natural Brain Nourishment for Memory and Focus"
+    },
+    "meta_description": {
+      "bn": "শিকড় বাকড়ের বিশুদ্ধ ব্রাহ্মীর শিকড় স্মৃতিশক্তি বাড়ায়, মনোযোগ উন্নত করে ও মস্তিষ্ককে সুস্থ রাখে।",
+      "en": "Shikor Bakor's pure Brahmi root boosts memory, improves focus and keeps the brain healthy."
+    },
+    "keywords": ["brahmi", "ব্রাহ্মী", "memory boost", "brain health", "bengali herbs", "nootropic"],
+    "stock_status": "in_stock",
+    "featured": true,
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "prod_004",
+    "name": { "bn": "আদার শিকড়", "en": "Ginger Root" },
+    "slug": "ginger-root",
+    "category": "digestive",
+    "price": 220,
+    "currency": "BDT",
+    "weight": "150g",
+    "description": {
+      "bn": "আদা (Zingiber officinale) বাংলার ঘরে ঘরে পরিচিত একটি শক্তিশালী ভেষজ শিকড়। কিন্তু আমাদের আদার শিকড় সাধারণ বাজারের আদা নয় — এটি বিশেষ প্রজাতির পুরনো গাছ থেকে সংগ্রহ করা, যেখানে জিঞ্জেরল ও শোগাওলের ঘনত্ব অনেক বেশি। শুকনো ও গুঁড়া অবস্থায় এর ঔষধিগুণ বহু গুণ বেড়ে যায়।",
+      "en": "Ginger (Zingiber officinale) is a powerful herbal root familiar in Bengali households. But our ginger root is not ordinary market ginger — it is collected from special varieties of mature plants with much higher concentrations of gingerol and shogaol. In dried and powdered form, its medicinal properties multiply many times."
+    },
+    "benefits": {
+      "bn": [
+        "বমি বমি ভাব ও বমি তাৎক্ষণিকভাবে কমায়",
+        "হজম শক্তি বৃদ্ধি করে ও গ্যাস দূর করে",
+        "সর্দি-কাশি ও গলা ব্যথায় তাৎক্ষণিক আরাম দেয়",
+        "শরীরের প্রদাহ কমায়",
+        "রক্তের শর্করা নিয়ন্ত্রণে সহায়তা করে",
+        "মাসিকের ব্যথা কমায়",
+        "হৃদরোগের ঝুঁকি কমাতে সহায়তা করে"
+      ],
+      "en": [
+        "Immediately relieves nausea and vomiting",
+        "Boosts digestion and eliminates gas",
+        "Provides instant relief from cold, cough and sore throat",
+        "Reduces body inflammation",
+        "Helps regulate blood sugar levels",
+        "Reduces menstrual pain",
+        "Helps reduce the risk of heart disease"
+      ]
+    },
+    "ingredients": {
+      "bn": "১০০% বিশুদ্ধ শুকনো আদার শিকড় (Zingiber officinale), কোনো সংযোজন নেই।",
+      "en": "100% pure dried Ginger root (Zingiber officinale), no additives."
+    },
+    "how_to_use": {
+      "bn": "গরম পানিতে আধা চা চামচ গুঁড়া মিশিয়ে চায়ের মতো পান করুন। লেবু ও মধু যোগ করলে আরও কার্যকর। দিনে ২-৩ বার পান করা যায়।",
+      "en": "Mix half a teaspoon of powder in hot water and drink like tea. Adding lemon and honey makes it more effective. Can be consumed 2-3 times a day."
+    },
+    "images": ["/images/products/ginger-placeholder.jpg"],
+    "meta_title": {
+      "bn": "আদার শিকড় — হজম ও পাচনতন্ত্রের প্রাকৃতিক সমাধান",
+      "en": "Ginger Root — Natural Solution for Digestion and Gut Health"
+    },
+    "meta_description": {
+      "bn": "শিকড় বাকড়ের বিশুদ্ধ আদার শিকড় হজম উন্নত করে, বমি দূর করে এবং প্রদাহ কমায়। ১০০% প্রাকৃতিক।",
+      "en": "Shikor Bakor's pure ginger root improves digestion, relieves nausea and reduces inflammation. 100% natural."
+    },
+    "keywords": ["ginger", "আদা", "digestion", "gut health", "bengali herbs", "anti-inflammatory"],
+    "stock_status": "in_stock",
+    "featured": true,
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "prod_005",
+    "name": { "bn": "হলুদের শিকড়", "en": "Turmeric Root" },
+    "slug": "turmeric-root",
+    "category": "immunity",
+    "price": 280,
+    "currency": "BDT",
+    "weight": "150g",
+    "description": {
+      "bn": "হলুদ (Curcuma longa) বাংলাদেশের সভ্যতার মতোই প্রাচীন। এই সোনালী শিকড় শুধু রান্নার মশলা নয় — এটি প্রকৃতির সবচেয়ে শক্তিশালী প্রদাহনাশক ও অ্যান্টিঅক্সিডেন্ট। আমাদের হলুদের শিকড় কুমিল্লার বিশেষ প্রজাতি থেকে সংগ্রহ করা, যেখানে কারকিউমিনের মাত্রা সাধারণ হলুদের তুলনায় ৩ গুণ বেশি।",
+      "en": "Turmeric (Curcuma longa) is as ancient as Bangladesh's civilization. This golden root is not just a cooking spice — it is nature's most powerful anti-inflammatory and antioxidant. Our turmeric root is collected from a special variety from Comilla, where the curcumin content is 3 times higher than ordinary turmeric."
+    },
+    "benefits": {
+      "bn": [
+        "শরীরের দীর্ঘস্থায়ী প্রদাহ দূর করে",
+        "ক্যান্সার প্রতিরোধে বৈজ্ঞানিকভাবে প্রমাণিত কার্যকর",
+        "যকৃৎ পরিষ্কার ও সুস্থ রাখে",
+        "ত্বক উজ্জ্বল ও স্বাস্থ্যকর করে",
+        "হৃদরোগের ঝুঁকি কমায়",
+        "রোগ প্রতিরোধ ক্ষমতা শক্তিশালী করে",
+        "হাড়ের ব্যথা ও বাতের উপশম করে"
+      ],
+      "en": [
+        "Eliminates chronic body inflammation",
+        "Scientifically proven effective in cancer prevention",
+        "Cleanses and keeps the liver healthy",
+        "Makes skin bright and healthy",
+        "Reduces risk of heart disease",
+        "Strengthens the immune system",
+        "Relieves bone pain and arthritis"
+      ]
+    },
+    "ingredients": {
+      "bn": "১০০% বিশুদ্ধ হলুদের শিকড় (Curcuma longa), কোনো সংযোজন নেই।",
+      "en": "100% pure Turmeric root (Curcuma longa), no additives."
+    },
+    "how_to_use": {
+      "bn": "আধা চা চামচ গুঁড়া উষ্ণ দুধ, ঘি ও গোলমরিচের সাথে মিশিয়ে 'গোল্ডেন মিল্ক' তৈরি করুন। গোলমরিচ কারকিউমিনের শোষণ ২০০০% বাড়িয়ে দেয়।",
+      "en": "Mix half a teaspoon of powder with warm milk, ghee and black pepper to make 'Golden Milk'. Black pepper increases the absorption of curcumin by 2000%."
+    },
+    "images": ["/images/products/turmeric-placeholder.jpg"],
+    "meta_title": {
+      "bn": "হলুদের শিকড় — প্রকৃতির সেরা প্রদাহনাশক ও ইমিউনিটি বুস্টার",
+      "en": "Turmeric Root — Nature's Best Anti-inflammatory and Immunity Booster"
+    },
+    "meta_description": {
+      "bn": "শিকড় বাকড়ের উচ্চ কারকিউমিন হলুদের শিকড় প্রদাহ কমায়, রোগ প্রতিরোধ শক্তি বাড়ায় ও ত্বক উজ্জ্বল করে।",
+      "en": "Shikor Bakor's high-curcumin turmeric root reduces inflammation, boosts immunity and brightens skin."
+    },
+    "keywords": ["turmeric", "হলুদ", "curcumin", "anti-inflammatory", "immunity", "bengali herbs", "golden milk"],
+    "stock_status": "in_stock",
+    "featured": false,
+    "createdAt": "2026-05-10T00:00:00Z"
+  }
+]

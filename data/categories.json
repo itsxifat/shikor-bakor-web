@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cat_001",
+    "name": { "bn": "অ্যাডাপ্টোজেন শিকড়", "en": "Adaptogen Roots" },
+    "slug": "adaptogen",
+    "description": {
+      "bn": "শরীরকে মানসিক ও শারীরিক চাপ মোকাবেলায় সাহায্যকারী শক্তিশালী ভেষজ শিকড়।",
+      "en": "Powerful herbal roots that help the body cope with mental and physical stress."
+    },
+    "image": "/images/categories/adaptogen.jpg",
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "cat_002",
+    "name": { "bn": "পাচনতন্ত্র সহায়ক", "en": "Digestive Support" },
+    "slug": "digestive",
+    "description": {
+      "bn": "হজম শক্তি বৃদ্ধি ও পাচনতন্ত্রকে সুস্থ রাখতে সাহায্যকারী প্রাকৃতিক শিকড়।",
+      "en": "Natural roots that support healthy digestion and strengthen the digestive system."
+    },
+    "image": "/images/categories/digestive.jpg",
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "cat_003",
+    "name": { "bn": "রোগ প্রতিরোধ শক্তি", "en": "Immunity Roots" },
+    "slug": "immunity",
+    "description": {
+      "bn": "শরীরের প্রাকৃতিক রোগ প্রতিরোধ ক্ষমতা বৃদ্ধিকারী প্রাচীন ভেষজ শিকড়।",
+      "en": "Ancient herbal roots that boost the body's natural immune defense system."
+    },
+    "image": "/images/categories/immunity.jpg",
+    "createdAt": "2026-05-10T00:00:00Z"
+  }
+]
