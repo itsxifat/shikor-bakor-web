@@ -133,7 +133,7 @@ export default function AdminLayout({ children }) {
   }
 
   return (
-    <div className="flex min-h-screen" style={{ backgroundColor: '#09090b', color: '#e4e4e7' }}>
+    <div className="flex h-screen overflow-hidden" style={{ backgroundColor: '#09090b', color: '#e4e4e7' }}>
       {/* Mobile overlay */}
       {sidebarOpen && (
         <div
@@ -151,9 +151,9 @@ export default function AdminLayout({ children }) {
       />
 
       {/* Main */}
-      <div className="flex-1 flex flex-col min-w-0">
+      <div className="flex-1 flex flex-col min-w-0 h-full">
         {/* Mobile topbar */}
-        <div className="md:hidden flex items-center gap-3 px-4 h-14 border-b sticky top-0 z-10" style={{ backgroundColor: '#09090b', borderColor: '#27272a' }}>
+        <div className="md:hidden flex items-center gap-3 px-4 h-14 border-b flex-shrink-0" style={{ backgroundColor: '#09090b', borderColor: '#27272a' }}>
           <button
             onClick={() => setSidebarOpen(true)}
             className="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 transition-colors"
@@ -166,7 +166,7 @@ export default function AdminLayout({ children }) {
           <span className="font-semibold text-white text-sm">Shikor Bakor Admin</span>
         </div>
 
-        <main className="flex-1 overflow-auto">
+        <main className="flex-1 overflow-auto min-h-0">
           {children}
         </main>
       </div>

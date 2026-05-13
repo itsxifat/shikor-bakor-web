@@ -130,12 +130,20 @@ export default function Footer() {
           <p className="text-cream/50 text-xs">
             {t.footer.copyright}
           </p>
-          <p className="text-cream/40 text-xs flex items-center gap-1">
-            {t.footer.madeWith}
-            <svg className="w-3 h-3 fill-terracotta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-            </svg>
-          </p>
+          <div className="flex items-center gap-4 flex-wrap justify-center">
+            <Link href="/terms-and-conditions" className="text-cream/40 hover:text-cream/70 text-xs transition-colors">
+              {t.footer.terms}
+            </Link>
+            <Link href="/privacy-policy" className="text-cream/40 hover:text-cream/70 text-xs transition-colors">
+              {t.footer.privacy}
+            </Link>
+            <p className="text-cream/40 text-xs flex items-center gap-1">
+              {t.footer.madeWith}
+              <svg className="w-3 h-3 fill-terracotta" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </p>
+          </div>
         </div>
       </div>
     </footer>
